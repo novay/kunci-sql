@@ -1,0 +1,42 @@
+{
+    "name": "novay/kunci-sql",
+    "description": "Seamless encryption for Laravel Eloquent models using Kunci.",
+    "type": "library",
+    "keywords": ["laravel", "encryption", "eloquent", "database", "security"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Novianto Rahmadi",
+            "email": "novay@btekno.id"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "novay/kunci": "dev-main", 
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Novay\\KunciSql\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Novay\\KunciSql\\KunciSqlServiceProvider"
+            ]
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Novay\\KunciSql\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }, 
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
